@@ -1,0 +1,12 @@
+streamlit
+numpy
+opencv-python-headless
+pillow
+joblib
+scikit-learn
+pandas
+tqdm
+# Tip: after testing locally, replace each name with name==version, e.g. scikit-learn==1.5.2
+# Get your versions with (PowerShell):
+#   pip freeze | findstr /i "streamlit numpy opencv scikit-learn joblib pillow pandas tqdm"
+# The scikit-learn version matters most: forensic_model.pkl must be loaded with the same version that created it.
